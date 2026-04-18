@@ -122,8 +122,12 @@
 }
 
 @layer base {
+    html {
+        @apply transition-colors duration-300;
+    }
+    
     body {
-        @apply bg-black;
+        @apply bg-background text-foreground;
     }
 }
 
